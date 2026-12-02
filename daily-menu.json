@@ -1,90 +1,6 @@
 {
-  "generated_at": "2026-12-02T21:07:51.126Z",
+  "generated_at": "2026-12-02T22:09:19.220Z",
   "items": [
-    {
-      "restaurant": "Kör étterem",
-      "url": "https://arco-s.com/",
-      "date": "2026. december 2., szerda",
-      "category": "Frissensültek",
-      "category_en": "Main courses",
-      "title_hu": "Rántott gouda sajt",
-      "title_en": "Fried Gouda cheese",
-      "pricing_model": "weight",
-      "price_huf": null,
-      "ingredients": "milk, eggs, gluten"
-    },
-    {
-      "restaurant": "Kör étterem",
-      "url": "https://arco-s.com/",
-      "date": "2026. december 2., szerda",
-      "category": "Frissensültek",
-      "category_en": "Freshly fried dishes",
-      "title_hu": "Sajtos zöldségfasírt",
-      "title_en": "Cheese vegetable patty",
-      "pricing_model": "weight",
-      "price_huf": null,
-      "ingredients": "eggs, milk, gluten"
-    },
-    {
-      "restaurant": "Kör étterem",
-      "url": "https://arco-s.com/",
-      "date": "2026. december 2., szerda",
-      "category": "Frissensültek",
-      "category_en": "Main courses",
-      "title_hu": "SZEZÁMMAGOS CSIRKEMELL",
-      "title_en": "Sesame-crusted chicken breast",
-      "pricing_model": "weight",
-      "price_huf": null,
-      "ingredients": "meat, poultry, gluten, sesame"
-    },
-    {
-      "restaurant": "Kör étterem",
-      "url": "https://arco-s.com/",
-      "date": "2026. december 2., szerda",
-      "category": "Frissensültek",
-      "category_en": "Main courses",
-      "title_hu": "Tejfölben pácolt rántott karaj",
-      "title_en": "Sour cream marinated breaded pork chop",
-      "pricing_model": "weight",
-      "price_huf": null,
-      "ingredients": "meat, pork, gluten, eggs, milk"
-    },
-    {
-      "restaurant": "Kör étterem",
-      "url": "https://arco-s.com/",
-      "date": "2026. december 2., szerda",
-      "category": "Köretek",
-      "category_en": "Side dishes",
-      "title_hu": "Rizs",
-      "title_en": "Rice",
-      "pricing_model": "weight",
-      "price_huf": null,
-      "ingredients": ""
-    },
-    {
-      "restaurant": "Kör étterem",
-      "url": "https://arco-s.com/",
-      "date": "2026. december 2., szerda",
-      "category": "Köretek",
-      "category_en": "Side dishes",
-      "title_hu": "Ropogós montenegrói steak burgonya",
-      "title_en": "Crispy Montenegrin steak potatoes",
-      "pricing_model": "weight",
-      "price_huf": null,
-      "ingredients": ""
-    },
-    {
-      "restaurant": "Kör étterem",
-      "url": "https://arco-s.com/",
-      "date": "2026. december 2., szerda",
-      "category": "Köretek",
-      "category_en": "Side dishes",
-      "title_hu": "Steak burgonya",
-      "title_en": "Steak potatoes",
-      "pricing_model": "weight",
-      "price_huf": null,
-      "ingredients": ""
-    },
     {
       "restaurant": "Grafi Bisztró",
       "url": "https://www.grafibisztro.hu/",
@@ -92,7 +8,7 @@
       "category": "Levesek",
       "category_en": "Soups",
       "title_hu": "Csülkös Bableves",
-      "title_en": "Bean Soup with Pork Knuckle",
+      "title_en": "Bean Soup With Pork Knuckle",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "meat, pork, gluten"
@@ -104,7 +20,7 @@
       "category": "Levesek",
       "category_en": "Soups",
       "title_hu": "Tejfölös Burgonyaleves",
-      "title_en": "Creamy potato soup",
+      "title_en": "Potato Soup With Sour Cream",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "milk, gluten"
@@ -116,7 +32,7 @@
       "category": "Főételek",
       "category_en": "Main courses",
       "title_hu": "Grillezett Csirkemell Pirított Szezámmagos Brokkolival",
-      "title_en": "Grilled Chicken Breast with Toasted Sesame Broccoli",
+      "title_en": "Grilled Chicken Breast With Toasted Sesame Broccoli",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "meat, poultry, sesame"
@@ -140,7 +56,7 @@
       "category": "Főételek",
       "category_en": "Main courses",
       "title_hu": "Bbq Sertéstarja Lilahagymachutney-Val",
-      "title_en": "BBQ Pork Neck with Red Onion Chutney",
+      "title_en": "Bbq Pork Collar With Red Onion Chutney",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "meat, pork, mustard, sulphites"
@@ -152,7 +68,7 @@
       "category": "Főételek",
       "category_en": "Main courses",
       "title_hu": "Borzas Sertéskaraj Sajttal És Tejföllel",
-      "title_en": "Crispy Pork Loin with Cheese and Sour Cream",
+      "title_en": "Potato Battered Pork Loin With Sour Cream And Grated Cheese",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "meat, pork, gluten, eggs, milk"
@@ -164,7 +80,7 @@
       "category": "Főételek",
       "category_en": "Main courses",
       "title_hu": "Hentestokány ( Házi Nokedlivel )",
-      "title_en": "Butcher's Stew with Dumplings",
+      "title_en": "Butcher-Style Pork Ragout (With Homemade Flour Dumplings)",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "meat, pork, gluten, eggs"
@@ -176,7 +92,7 @@
       "category": "Főételek",
       "category_en": "Main courses",
       "title_hu": "Stir Fry Thai Zöldséges Rizs ( Csirkehúsos Tavasztekerccsel )",
-      "title_en": "Stir-fried Thai rice with vegetables and spring rolls",
+      "title_en": "Thai Stir-Fried Rice With Vegetables ( With A Chicken Spring Roll)",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "meat, poultry, gluten, soybeans, sesame"
@@ -200,7 +116,7 @@
       "category": "Főételek",
       "category_en": "Main courses",
       "title_hu": "Citromos-Zsályás Sült Pulykamell, Sült Gyökérzöldségekkel És Rukkolás-Diós Kuszkusszal ( Smart Lunch Winter )",
-      "title_en": "Lemon Sage Turkey Breast with Root Vegetables and Arugula Nut Couscous",
+      "title_en": "Roasted Turkey Breast With Lemon And Sage, Served With Roasted Root Vegetables And Couscous With Arugula And Walnuts (Smart Lunch Winter)",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "meat, poultry, gluten, nuts"
@@ -224,7 +140,7 @@
       "category": "Köretek",
       "category_en": "Side dishes",
       "title_hu": "Házi Nokedli",
-      "title_en": "Homemade Dumplings",
+      "title_en": "Homemade Flour Dumplings",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "eggs, gluten"
@@ -236,7 +152,7 @@
       "category": "Köretek",
       "category_en": "Side dishes",
       "title_hu": "Sült Cikkburgonya Cheddaröntettel",
-      "title_en": "Roasted potato wedges with cheddar sauce",
+      "title_en": "Roasted Potato Wedges With Cheddar Sauce",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "milk, gluten"
@@ -248,7 +164,7 @@
       "category": "Köretek",
       "category_en": "Side dishes",
       "title_hu": "Fűszeres Édesburgonya",
-      "title_en": "Spiced Sweet Potato",
+      "title_en": "Spiced Sweet Potatoes",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": ""
@@ -260,7 +176,7 @@
       "category": "Saláták",
       "category_en": "Salads",
       "title_hu": "Zöldséges Lencsesaláta",
-      "title_en": "Vegetable Lentil Salad",
+      "title_en": "Lentil Salad With Vegetables",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": ""
@@ -272,7 +188,7 @@
       "category": "Saláták",
       "category_en": "Salads",
       "title_hu": "Joghurtos Kínai Kel Saláta Paradicsommal",
-      "title_en": "Yogurt Chinese Cabbage Salad with Tomato",
+      "title_en": "Napa Cabbage Salad With Yogurt Dressing And Tomatoes",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "milk"
@@ -296,7 +212,7 @@
       "category": "Desszertek",
       "category_en": "Desserts",
       "title_hu": "Banános Vaníliás Gofri",
-      "title_en": "Banana Vanilla Waffle",
+      "title_en": "Banana-Vanilla Waffle",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "eggs, milk, gluten"
@@ -355,11 +271,35 @@
       "date": "2026. december 2., szerda",
       "category": "Frissensültek",
       "category_en": "Main courses",
+      "title_hu": "Rántott gouda sajt",
+      "title_en": "Fried Gouda cheese",
+      "pricing_model": "weight",
+      "price_huf": null,
+      "ingredients": "milk, eggs, gluten"
+    },
+    {
+      "restaurant": "Kör étterem",
+      "url": "https://arco-s.com/",
+      "date": "2026. december 2., szerda",
+      "category": "Frissensültek",
+      "category_en": "Main courses",
       "title_hu": "Rántott karfiol",
       "title_en": "Fried cauliflower",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": "eggs, gluten"
+    },
+    {
+      "restaurant": "Kör étterem",
+      "url": "https://arco-s.com/",
+      "date": "2026. december 2., szerda",
+      "category": "Frissensültek",
+      "category_en": "Freshly fried dishes",
+      "title_hu": "Sajtos zöldségfasírt",
+      "title_en": "Cheese vegetable patty",
+      "pricing_model": "weight",
+      "price_huf": null,
+      "ingredients": "eggs, milk, gluten"
     },
     {
       "restaurant": "Kör étterem",
@@ -377,10 +317,70 @@
       "restaurant": "Kör étterem",
       "url": "https://arco-s.com/",
       "date": "2026. december 2., szerda",
+      "category": "Frissensültek",
+      "category_en": "Main courses",
+      "title_hu": "SZEZÁMMAGOS CSIRKEMELL",
+      "title_en": "Sesame-crusted chicken breast",
+      "pricing_model": "weight",
+      "price_huf": null,
+      "ingredients": "meat, poultry, gluten, sesame"
+    },
+    {
+      "restaurant": "Kör étterem",
+      "url": "https://arco-s.com/",
+      "date": "2026. december 2., szerda",
+      "category": "Frissensültek",
+      "category_en": "Main courses",
+      "title_hu": "Tejfölben pácolt rántott karaj",
+      "title_en": "Sour cream marinated breaded pork chop",
+      "pricing_model": "weight",
+      "price_huf": null,
+      "ingredients": "meat, pork, gluten, eggs, milk"
+    },
+    {
+      "restaurant": "Kör étterem",
+      "url": "https://arco-s.com/",
+      "date": "2026. december 2., szerda",
       "category": "Köretek",
       "category_en": "Side dishes",
       "title_hu": "Édes-chilis sült zöldbab",
       "title_en": "Sweet chili roasted green beans",
+      "pricing_model": "weight",
+      "price_huf": null,
+      "ingredients": ""
+    },
+    {
+      "restaurant": "Kör étterem",
+      "url": "https://arco-s.com/",
+      "date": "2026. december 2., szerda",
+      "category": "Köretek",
+      "category_en": "Side dishes",
+      "title_hu": "Rizs",
+      "title_en": "Rice",
+      "pricing_model": "weight",
+      "price_huf": null,
+      "ingredients": ""
+    },
+    {
+      "restaurant": "Kör étterem",
+      "url": "https://arco-s.com/",
+      "date": "2026. december 2., szerda",
+      "category": "Köretek",
+      "category_en": "Side dishes",
+      "title_hu": "Ropogós montenegrói steak burgonya",
+      "title_en": "Crispy Montenegrin steak potatoes",
+      "pricing_model": "weight",
+      "price_huf": null,
+      "ingredients": ""
+    },
+    {
+      "restaurant": "Kör étterem",
+      "url": "https://arco-s.com/",
+      "date": "2026. december 2., szerda",
+      "category": "Köretek",
+      "category_en": "Side dishes",
+      "title_hu": "Steak burgonya",
+      "title_en": "Steak potatoes",
       "pricing_model": "weight",
       "price_huf": null,
       "ingredients": ""
